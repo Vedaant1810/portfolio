@@ -1,0 +1,29 @@
+<section class="about">
+  <h1>About Me</h1>
+
+  <h2>Professional background</h2>
+  <p>I'am a computer science student who hase completed internships in various fields including Information Technology, Data Management and Integration, and Business Analytics'</p>
+
+  <h2>Technical skills</h2>
+  <ul>
+    <% @skills.each do |skill| %>
+      <li><%= skill %></li>
+    <% end %>
+  </ul>
+
+  <h2>Education</h2>
+  <ul>
+    <% @education.each do |edu| %>
+      <li><strong><%= edu[:degree] %></strong>, <%= edu[:school] %> — <%= edu[:year] %></li>
+    <% end %>
+  </ul>
+
+  <h2>Notable achievements</h2>
+  <ul>
+    <% @achievements.each do |ach| %>
+      <li><%= ach %></li>
+    <% end %>
+  </ul>
+
+  <p><%= link_to "Back to Home", root_path %></p>
+</section>
