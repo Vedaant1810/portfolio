@@ -1,15 +1,55 @@
-<section class="work">
-  <h1>Work & Projects</h1>
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Work | Dev Portfolio</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="stylesheet" href="styles.css">
+  </head>
 
-  <div class="projects">
-    <% @projects.each do |project| %>
-      <article class="project-card">
-        <h2><%= project[:title] %></h2>
-        <p class="project-desc"><%= project[:description] %></p>
-        <p class="project-tech"><strong>Technologies:</strong> <%= project[:technologies].join(", ") %></p>
-      </article>
-    <% end %>
-  </div>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="nav-brand" href="index.html">Dev Portfolio</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Work</a></li>
+        </ul>
+      </nav>
+    </header>
 
-  <p><%= link_to "Back to Home", root_path %></p>
-</section>
+    <main class="container">
+
+      <section class="work">
+        <h1>Work &amp; Projects</h1>
+
+        <div class="projects">
+
+          <article class="project-card">
+            <h2>MLB Gameday</h2>
+            <p class="project-desc">
+              A Python API to retrieve and read MLB GameDay data. Works with real-time data, getting information as games are being played.
+            </p>
+            <p class="project-tech"><strong>Technologies:</strong> Python, MLBStatCast</p>
+          </article>
+
+          <article class="project-card">
+            <h2>Baseball Statistical Analysis</h2>
+            <p class="project-desc">
+              Using R/Python and baseball statistics databases to analyze raw player stats, understand trends, and apply the insights to game operations and strategy decisions.
+            </p>
+            <p class="project-tech"><strong>Technologies:</strong> Python, R, Baseball Savant</p>
+          </article>
+
+        </div>
+
+        <p><a href="index.html">Back to Home</a></p>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2025 Vedaant Patel. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

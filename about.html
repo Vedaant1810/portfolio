@@ -1,29 +1,58 @@
-<section class="about">
-  <h1>About Me</h1>
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>About | Dev Portfolio</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="stylesheet" href="styles.css">
+  </head>
 
-  <h2>Professional background</h2>
-  <p>I'am a computer science student who hase completed internships in various fields including Information Technology, Data Management and Integration, and Business Analytics'</p>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="nav-brand" href="index.html">Dev Portfolio</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="work.html">Work</a></li>
+        </ul>
+      </nav>
+    </header>
 
-  <h2>Technical skills</h2>
-  <ul>
-    <% @skills.each do |skill| %>
-      <li><%= skill %></li>
-    <% end %>
-  </ul>
+    <main class="container">
 
-  <h2>Education</h2>
-  <ul>
-    <% @education.each do |edu| %>
-      <li><strong><%= edu[:degree] %></strong>, <%= edu[:school] %> — <%= edu[:year] %></li>
-    <% end %>
-  </ul>
+      <section class="about">
+        <h1>About Me</h1>
 
-  <h2>Notable achievements</h2>
-  <ul>
-    <% @achievements.each do |ach| %>
-      <li><%= ach %></li>
-    <% end %>
-  </ul>
+        <h2>Professional background</h2>
+        <p>I'm a computer science student who has completed internships in various fields including Information Technology, Data Management and Integration, and Business Analytics.</p>
 
-  <p><%= link_to "Back to Home", root_path %></p>
-</section>
+        <h2>Technical skills</h2>
+        <ul>
+          <li>Ruby on Rails</li>
+          <li>Python</li>
+          <li>JavaScript</li>
+          <li>SQL</li>
+          <li>Git & GitHub</li>
+        </ul>
+
+        <h2>Education</h2>
+        <ul>
+          <li><strong>B.S. Computer Science</strong>, University of Memphis — 2025</li>
+        </ul>
+
+        <h2>Notable achievements</h2>
+        <ul>
+          <li>Internships in IT, Data Integration, and Business Analytics</li>
+          <li>Completed multiple academic and personal projects</li>
+        </ul>
+
+        <p><a href="index.html">Back to Home</a></p>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2025 Vedaant Patel. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
